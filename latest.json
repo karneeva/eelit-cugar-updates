@@ -1,0 +1,7 @@
+{
+  "version": "1.4.6",
+  "label": "Beta14.6",
+  "date": "2026-07-04",
+  "note": "Fix report/monitor fornitori, esclusioni OU allineate alla Dashboard, split permesso Gruppi in Read/Write, verifica aggiornamenti.",
+  "contact": "Per ottenere l'aggiornamento contattare EELIT: support@eelit.it"
+}
