@@ -1,7 +1,7 @@
 {
-  "version": "1.4.7",
-  "label": "Beta14.7",
-  "date": "2026-07-04",
-  "note": "Consolidamento post-review (helper condivisi, fonte unica permessi), verifica aggiornamenti con download/installazione integrati.",
+  "version": "1.4.8",
+  "label": "Beta14.8",
+  "date": "2026-07-15",
+  "note": "Riorganizzazione workspace, fix splash screen del launcher, installer alleggerito (rimosso asset duplicato).",
   "contact": "Per ottenere l'aggiornamento contattare EELIT: support@eelit.it"
 }
